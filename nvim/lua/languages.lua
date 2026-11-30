@@ -87,8 +87,7 @@ return {
 	},
 	gdscript = {
 		lsp_package = false,
-		formatter = "gdtoolkit",
-		formatter_cli = "gdformat",
+		formatter = "gdscript-formatter",
 		debugger = false,
 	},
 }
